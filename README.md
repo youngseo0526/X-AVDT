@@ -143,6 +143,8 @@ python train/evaluate.py --data_dir /path/to/pt/ --ckpt results/x_avdt/model_bes
 ```
 
 
+By default, [evaluate.py](train/evaluate.py) writes `score_overall.json` next to the checkpoint. Append `--save_json run_01.json` to the evaluation command to choose a separate file for each run. Add `--per_model_id` to include metrics for each generator.
+
 ## Citation
 
 ```bibtex
