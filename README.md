@@ -37,7 +37,7 @@ The Hallo feature extraction uses the original [Hallo](https://github.com/fudan-
 hallo/pretrained_models/
 ```
 
-The easiest setup is to clone the official pretrained model bundle from Hugging Face:
+To clone the Hallo model bundle from Hugging Face, first install [Git LFS](https://git-lfs.com/), then run the commands below. For a manual download, see the directory layout below the commands.
 
 ```bash
 cd hallo
