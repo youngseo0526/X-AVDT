@@ -52,7 +52,7 @@ class EarlyStopping:
         if self.best_score is None:
             self.best_score = score
             self.save_checkpoint(model)
-        elif score < self.best_score + self.delta:
+        elif score <= self.best_score or score < self.best_score + self.delta:
             self.counter += 1
             if self.verbose:
                 print(f'EarlyStopping counter: {self.counter} / {self.patience}')
