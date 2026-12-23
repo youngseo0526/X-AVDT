@@ -127,7 +127,7 @@ Finally, pack the whole-clip feature outputs into the training layout. This step
 ```bash
 python hallo/preprocess_videos.py pack-features \
   --feature_dir /path/to/hallo_features \
-  --output_dir /path/to/pt \
+  --output_dir /path/to/pt
 ```
 
 ## Training
