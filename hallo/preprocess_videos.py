@@ -248,6 +248,8 @@ def parse_args():
     pack.add_argument("--clip_len", type=int, default=16)
 
     args = parser.parse_args()
+    if args.command == "pack-features" and args.clip_len <= 0:
+        parser.error("--clip_len must be a positive integer")
     if getattr(args, "duration", None) is not None and args.duration <= 0:
         args.duration = None
     return args
