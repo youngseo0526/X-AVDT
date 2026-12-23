@@ -143,6 +143,12 @@ python train/evaluate.py --data_dir /path/to/pt/ --ckpt results/x_avdt/model_bes
 ```
 
 
+## License
+
+- **X-AVDT code and released detector weights**: [CC BY-NC 4.0](LICENSE). Non-commercial use only, with attribution.
+- **Hallo-based code** under `hallo/`: derived from [Hallo](https://github.com/fudan-generative-vision/hallo) and remains under its original [MIT License](hallo/LICENSE). It includes portions originating from other projects, such as [Diffusers](https://github.com/huggingface/diffusers) and [AnimateDiff](https://github.com/guoyww/AnimateDiff), which remain under their respective licenses.
+- **Third-party pretrained models** (e.g., Hallo, Stable Diffusion, InsightFace) and **source datasets** are subject to their own terms. Please check them before use.
+
 ## Citation
 
 ```bibtex
