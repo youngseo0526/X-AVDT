@@ -137,7 +137,9 @@ python train/train.py --data_dir /path/to/pt/
 ```
 
 ## Evaluation
-Download the pretrained X-AVDT detector weights from the following [link](https://drive.google.com/file/d/1O5Xov2UQMIApzSAf63aJ80owJjunkxS7/view?usp=sharing). Then run the evaluation scripts:
+> **Note:** The previously released detector weights have been temporarily withdrawn because they do not reproduce the reported results (see [#7](https://github.com/youngseo0526/X-AVDT/issues/7)). We will update this section once a verified checkpoint is available.
+
+To evaluate a trained checkpoint, run:
 ```bash
 python train/evaluate.py --data_dir /path/to/pt/ --ckpt results/x_avdt/model_best.pt 
 ```
