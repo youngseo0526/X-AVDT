@@ -143,11 +143,14 @@ python train/evaluate.py --data_dir /path/to/pt/ --ckpt results/x_avdt/model_bes
 ```
 
 
+By default, [evaluate.py](train/evaluate.py) writes `score_overall.json` next to the checkpoint. Append `--save_json run_01.json` to the evaluation command to choose a separate file for each run. Add `--per_model_id` to include metrics for each generator.
+
 ## License
 
 - **X-AVDT code and released detector weights**: [CC BY-NC 4.0](LICENSE). Non-commercial use only, with attribution.
 - **Hallo-based code** under `hallo/`: derived from [Hallo](https://github.com/fudan-generative-vision/hallo) and remains under its original [MIT License](hallo/LICENSE). It includes portions originating from other projects, such as [Diffusers](https://github.com/huggingface/diffusers) and [AnimateDiff](https://github.com/guoyww/AnimateDiff), which remain under their respective licenses.
 - **Third-party pretrained models** (e.g., Hallo, Stable Diffusion, InsightFace) and **source datasets** are subject to their own terms. Please check them before use.
+
 
 ## Citation
 
